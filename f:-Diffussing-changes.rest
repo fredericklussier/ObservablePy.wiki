@@ -1,0 +1,34 @@
+Diffusing is the action to diffuse the change of an observable element to its observer.
+
+Diffuse the changed value of an observable element.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+This is performed automaticaly when you use the property setter. You can also do it manually in your function.
+
+.. code-block:: python
+
+    self.diffuse(what, previousValue, value)
+
+* what (str): the observable element name to diffuse 
+* previousValue (any): the previous value before the observable element change
+* actualValue (any): the actual values the observable element
+
+**Notes**
+- Each observers which subsrcibes to the observer element will be notify.
+- Each observers which subsrcibes to many observer elements that include this one will be notify.
+- Each observers which subsrcibes to the class state (all observer elements of the class) will be notify.
+
+Diffuse changes of all observable elements 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+This is usefull when you want to notify observer of many changes ones. But you have to give a tuple of Observable element name and their value.
+
+.. code-block:: python
+
+    self.diffuse(what, previousValue, value)
+
+* previousValue (dict(str,any)): the previous values before the changed. 
+* actualValue (dict(str,any)): the previous values before the changed
+
+**Notes**
+- Each observers which subsrcibes to an included observer element will be notify.
+- Each observers which subsrcibes to many observer elements that are included will be notify.
+- Each observers which subsrcibes to the class state (all observer elements of the class) will be notify.
