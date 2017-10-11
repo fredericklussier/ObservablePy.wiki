@@ -13,6 +13,7 @@ This is performed automaticaly when you use the property setter. You can also do
 * actualValue (any): the actual values the observable element
 
 **Notes**
+
 - Each observers which subsrcibes to the observer element will be notify.
 - Each observers which subsrcibes to many observer elements that include this one will be notify.
 - Each observers which subsrcibes to the class state (all observer elements of the class) will be notify.
@@ -29,6 +30,7 @@ This is usefull when you want to notify observer of many changes ones. But you h
 * actualValue (dict(str,any)): the previous values before the changed
 
 **Notes**
+
 - Each observers which subsrcibes to an included observer element will be notify.
 - Each observers which subsrcibes to many observer elements that are included will be notify.
 - Each observers which subsrcibes to the class state (all observer elements of the class) will be notify.
