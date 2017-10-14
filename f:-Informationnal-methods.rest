@@ -32,7 +32,7 @@ result:
 
 Is this is an observable element
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Mention if an element or many elements are observable element.
+Mention if an element is an observable element.
 
 * Element (str): the element name to evaluate
 
@@ -49,6 +49,7 @@ result:
 
     False
 
+Mention if a list of elements are observable elements.
 * Elements (array of strings): Element names to evaluate
 
 .. code-block:: python
